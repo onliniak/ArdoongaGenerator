@@ -1,0 +1,30 @@
+        (
+            
+        name   = # if null use filename
+        description =
+        author =
+        license =
+        
+        imports-list = (
+            import androidx.compose.foundation.layout.Row
+        )
+        flags-list = (
+            a
+            b
+            c
+        ) # Tu pomysł jest taki, by przekazać dodatkowe informacje między komponentami
+          # Na przykład, żeby nie dodawać po raz drugi tego samego importu
+        dependencies-list = (
+            a
+            b
+            c
+        ) # W sensie dodać coś do package.json, composer.json albo czegoś podobnego
+        allowed-methods-list = (
+
+        )
+
+        start-tag = "Row(Modifier.padding(innerPadding)) {"
+        middle-tag =
+        end-tag = "}"
+
+        )

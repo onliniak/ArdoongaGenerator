@@ -1,0 +1,12 @@
+(
+    name = Text
+    start-tag = 'Text("'
+    end-tag   = '")'
+    imports-list = (
+        import androidx.compose.material3.Text
+    )
+    allowed-methods-list = (
+        mizeria
+        mizeriaogrodowa
+    )
+)

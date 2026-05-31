@@ -1,0 +1,16 @@
+       - Row(
+            Column(
+                text: Hello
+            )
+            Column(
+                text-mizeria-ogrodowa: World
+            )
+        )
+        - Row:style=malina(
+            Column:style=fasola(
+                text: World
+            )
+            Column(
+                text::style=truskawka Hello
+            )
+        )
